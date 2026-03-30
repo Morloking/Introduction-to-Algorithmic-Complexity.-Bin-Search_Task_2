@@ -24,9 +24,9 @@ int main() {
     setlocale(LC_ALL, "RUSSIAN");
     int point{ 0 };
     int arr[9]{ 14, 16, 19, 32, 32, 32, 56, 69, 72 };
-    std::cout << "Ââåäèòå òî÷êó îòñ÷¸òà: ";
+    std::cout << "Ð’Ð²ÐµÐ´Ð¸Ñ‚Ðµ Ñ‚Ð¾Ñ‡ÐºÑƒ Ð¾Ñ‚ÑÑ‡Ñ‘Ñ‚Ð°: ";
     std::cin >> point;
-    std::cout << "Êîëè÷åñòâî ýëåìåíòîâ â ìàññèâå áîëüøèõ, ÷åì " <<
+    std::cout << "ÐšÐ¾Ð»Ð¸Ñ‡ÐµÑÑ‚Ð²Ð¾ ÑÐ»ÐµÐ¼ÐµÐ½Ñ‚Ð¾Ð² Ð² Ð¼Ð°ÑÑÐ¸Ð²Ðµ Ð±Ð¾Ð»ÑŒÑˆÐ¸Ñ…, Ñ‡ÐµÐ¼ " <<
         point << ": " << findAmountBigElementsAfterPoint(arr, 9, point) << "\n";
     return 0;
 }
